@@ -385,3 +385,18 @@ footer p {
     height: 250px;
   }
 }
+.team-card:nth-child(4) {
+  grid-column: 1 / 2;
+  transform: translateX(50%);
+}
+
+.team-card:nth-child(5) {
+  grid-column: 2 / 3;
+  transform: translateX(50%);
+}
+
+/* Keep hover animation working */
+.team-card:nth-child(4):hover,
+.team-card:nth-child(5):hover {
+  transform: translate(50%, -8px);
+}
